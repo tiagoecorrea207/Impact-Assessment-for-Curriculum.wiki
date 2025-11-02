@@ -32,11 +32,11 @@ Average monthly wages for laboratory technicians, for 30 years = 4000 (13.3333 x
 
 Number of laboratory technicians across laboratories:
 
-Lab 1 - 6 (8h shifts)
-Lab 2 - 6 (8h shifts)
-Lab 3 - 7 (8h shifts)
-Lab 4 - 2 (24h shifts)
-Lab 5 - 2 (24h shifts)
+* Lab 1 - 6 (8h shifts)
+* Lab 2 - 6 (8h shifts)
+* Lab 3 - 7 (8h shifts)
+* Lab 4 - 2 (24h shifts)
+* Lab 5 - 2 (24h shifts)
 
 LIMS ROI Calculator: [Thermo Fisher ROI Calculator](https://www.thermofisher.com/br/en/home/digital-solutions/lab-informatics/lab-information-management-systems-lims/cost-savings-calculator.html)
 
