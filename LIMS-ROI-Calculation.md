@@ -12,12 +12,12 @@ The projected **Sample Output** from all business processes were:
 * Business process 6 (BP6)- R&D - 3 daily samples delivered for 6 types of a product - 18 samples per day (Lab 5 only)
 
 **Samples across all Labs**
-BP1 - 480 samples per day 
-BP2 - 120 samples per day
-BP3 - 120 samples per day
-BP4 - 35 samples per day
-BP5 - 75 samples per day
-BP6 - 18 samples per day
+* BP1 - 480 samples per day 
+* BP2 - 120 samples per day
+* BP3 - 120 samples per day
+* BP4 - 35 samples per day
+* BP5 - 75 samples per day
+* BP6 - 18 samples per day
 
 Total amount of samples in a year for all laboratories = **265,720**
 
