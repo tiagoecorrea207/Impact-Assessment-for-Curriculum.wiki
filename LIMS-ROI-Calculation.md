@@ -21,12 +21,12 @@ The projected **Sample Output** from all business processes were:
 
 Total amount of samples in a year for all laboratories = **265,720**
 
-Average **monthly wages for laboratory technicians**, in Brazil real:
+Average **monthly wages for laboratory technicians**, for each 10 years between 2005 and 2035, in Brazil real:
 
-* 2005 - 2500
-* 2015 - 3500
-* 2025 - 4500
-* 2035 - 5500
+* Starting in 2005 - 2500
+* Starting in 2015 - 3500
+* Starting in 2025 - 4500
+* Starting in 2035 - 5500
 
 Average monthly wages for laboratory technicians, for 30 years = 4000 (13.3333 x 4000 = **53333 per year**)
 
