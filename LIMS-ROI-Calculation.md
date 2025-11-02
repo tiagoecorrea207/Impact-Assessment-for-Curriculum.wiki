@@ -1,0 +1,54 @@
+I am a specialist in LIMS (Laboratory Information Management Systems).
+
+In the project I conduct under Cybertecnica for a large Brazilian mining company, **5 laboratories** that serve to quality assurance, environmental monitoring and R&D through all the company's business processes were fully digitalized.
+
+The projected **Sample Output** from all business processes were:
+
+* Business process 1 (BP1) - Production - 20 points of collection versus hourly samples = 240 samples per day (for each Lab 1 and Lab 2)
+* Business process 2 (BP2) - Batches of products to Brazilian clients - 1 client receiving hourly batches of products versus 2 = 48 samples per day (for each Lab 1 and Lab 2; half of the samples for Lab 3)
+* Business process 3 (BP3) - Raw material or already-finished products - 4 daily arrivals versus 6 different raw material or already-finished products providers versus 2 = 48 samples per day (for each Lab 1 and Lab 2; half of the samples for Lab 3)
+* Business process 4 (BP4)- Batches of products to foreign clients - 7 daily dispatches versus 2 = 14 samples per day (for each Lab 1 and Lab 2; half of the samples for Lab 3)
+* Business process 5 (BP5)- Environmental monitoring - 25 points of collect versus 3-hourly samples = 75 samples per day (Lab 4 only)
+* Business process 6 (BP6)- R&D - 3 daily samples delivered for 6 types of a product - 18 samples per day (Lab 5 only)
+
+**Samples across all Labs**
+BP1 - 480 samples per day 
+BP2 - 120 samples per day
+BP3 - 120 samples per day
+BP4 - 35 samples per day
+BP5 - 75 samples per day
+BP6 - 18 samples per day
+
+Total amount of samples in a year for all laboratories = **265,720**
+
+Average **monthly wages for laboratory technicians**, in Brazil Real:
+
+* 2005 - 2500
+* 2015 - 3500
+* 2025 - 4500
+* 2035 - 5500
+
+Average monthly wages for laboratory technicians, for 30 years = 4000 (13.3333 x 4000 = **53333 per year**)
+
+Number of laboratory technicians across laboratories:
+
+Lab 1 - 6 (8h shifts)
+Lab 2 - 6 (8h shifts)
+Lab 3 - 7 (8h shifts)
+Lab 4 - 2 (24h shifts)
+Lab 5 - 2 (24h shifts)
+
+LIMS ROI Calculator: [Thermo Fisher ROI Calculator](https://www.thermofisher.com/br/en/home/digital-solutions/lab-informatics/lab-information-management-systems-lims/cost-savings-calculator.html)
+
+Inputs used for simulation in the LIMS ROI Calculator:
+
+<img width="1368" height="748" alt="image" src="https://github.com/user-attachments/assets/9d572b72-1fbf-4a2c-9a21-5a8fb994c304" />
+
+whose values below were calculated accordingly:
+
+* Minutes analysts spend each day on manual result checks: each laboratory technician spends 9 minutes per working hour for manual result check plus manual result collation and report creation.
+
+* Hours per site, per day, analysts spend manually transcribing data: Fixed that 15 minutes per hour are consumed, for this task, by each laboratory technician. Only data transcription that can be replaced by instrument integration was covered, using this rule: Lab 1 - 2 lab technicians per shift (had manual data transcription replaceable by instrument integration); Lab 2 - 2 technicians per shift; Labs 3, 4 and 5 - 1 technician per shift.
+
+Find [here](https://github.com/user-attachments/files/23292485/Calc.pdf) results for this simulation in terms of cost savings for the large Brazilian mining company. Average yearly cost savings of USD 626,574, or USD 18,8 million, in 30 years.
+
