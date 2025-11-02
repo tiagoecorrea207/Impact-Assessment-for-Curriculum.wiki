@@ -38,7 +38,7 @@ Number of laboratory technicians across laboratories:
 * Lab 4 - 2 (24h shifts)
 * Lab 5 - 2 (24h shifts)
 
-LIMS ROI Calculator: [Thermo Fisher ROI Calculator](https://www.thermofisher.com/br/en/home/digital-solutions/lab-informatics/lab-information-management-systems-lims/cost-savings-calculator.html)
+LIMS ROI Calculator: [LIMS ROI Calculator](https://www.thermofisher.com/br/en/home/digital-solutions/lab-informatics/lab-information-management-systems-lims/cost-savings-calculator.html)
 
 Inputs used for simulation in the LIMS ROI Calculator:
 
