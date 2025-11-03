@@ -1,8 +1,24 @@
+**Senior Software Engineer Impact**
+
+**Revenue of tax services (ISS) for São Paulo, SP, Brasil (2024):**
+
+Read the official data [here](https://prefeitura.sp.gov.br/documents/d/fazenda/inciso-i-arrecadacao22024)
+
+15.487.733.449 * (Brazil real to USD exchange rate, as of 2025, or 1/5.5) = **2.8 billion**
+
+**Number of citizens living on São Paulo, SP, Brasil (2024):**
+
+Read data [here](https://www.statista.com/statistics/259227/largest-cities-in-brazil/)
+
+**11.9 million**
+
+
+
 **Software Consultant Impact (LIMS)**
 
 I am a specialist in LIMS (Laboratory Information Management Systems).
 
-In the project I conduct under Cybertecnica for a large Brazilian company, **5 laboratories** that serve to quality assurance, environmental monitoring and R&D through all the company's business processes were fully digitalized. USD to Brazil real exchange rate employed in this calculation is 5.
+In the project I conducted under a Brazilian consultancy company for a large Brazilian company, **5 laboratories** that serve to quality assurance, environmental monitoring and R&D through all the company's business processes were fully digitalized. USD to Brazil real exchange rate employed in this calculation is 5.
 
 The projected **Sample Output** from all business processes were:
 
@@ -53,4 +69,6 @@ whose values below were calculated accordingly:
 * Hours per site, per day, analysts spend manually transcribing data: Fixed that 15 minutes per hour are consumed, for this task, by each laboratory technician. Only data transcription that can be replaced by instrument integration was covered, using this rule: Lab 1 - 2 lab technicians per shift (had manual data transcription replaceable by instrument integration); Lab 2 - 2 technicians per shift; Labs 3, 4 and 5 - 1 technician per shift.
 
 Find [here](https://github.com/user-attachments/files/23292485/Calc.pdf) results for this simulation in terms of cost savings for the large Brazilian company. Average yearly direct cost savings, because of LIMS adoption, of **USD 626,574**, or **USD 18,8 million**, in 30 years.
+
+
 
