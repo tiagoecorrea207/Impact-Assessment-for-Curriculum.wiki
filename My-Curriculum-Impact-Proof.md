@@ -1,3 +1,5 @@
+**Software Consultant Impact (LIMS)**
+
 I am a specialist in LIMS (Laboratory Information Management Systems).
 
 In the project I conduct under Cybertecnica for a large Brazilian company, **5 laboratories** that serve to quality assurance, environmental monitoring and R&D through all the company's business processes were fully digitalized. USD to Brazil real exchange rate employed in this calculation is 5.
