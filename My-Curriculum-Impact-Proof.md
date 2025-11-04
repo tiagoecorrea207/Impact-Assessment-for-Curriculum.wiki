@@ -42,6 +42,7 @@ Scenario | Salary cost | Infra & tools (R$) | Total Over System Lifetime (USD)
 Base (2 months) | 7.066X | 75,000 | **1,013,544**
 
 Operational cost over 30 years: at least the double of the initial deployment of the REST API solution
+
 Operational cost savings over 30 years: > 1,013,544 or **> USD 1 M**
 
 ## **Software Consultant Impact (LIMS)**
