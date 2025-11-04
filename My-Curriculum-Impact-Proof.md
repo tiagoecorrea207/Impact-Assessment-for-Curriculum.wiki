@@ -1,18 +1,18 @@
 ## **Senior Software Engineer Impact**
 
-***Revenue of tax services (ISS) for São Paulo, SP, Brasil (2024):**
+### ***Revenue of tax services (ISS) for São Paulo, SP, Brasil (2024):**
 
 Read the official data [here](https://prefeitura.sp.gov.br/documents/d/fazenda/inciso-i-arrecadacao22024)
 
-15.487.733.449 * (Brazil real to USD exchange rate, as of 2025, or 1/5.5) = **2.8 billion**
+15.487.733.449 * (Brazil real to USD exchange rate, as of 2025, or 1/5.5) = _**2.8 billion**_
 
-**Number of citizens living on São Paulo, SP, Brasil (2024):**
+### **Number of citizens living on São Paulo, SP, Brasil (2024):**
 
 Read data [here](https://www.statista.com/statistics/259227/largest-cities-in-brazil/)
 
-**11.9 million**
+_**11.9 million**_
 
-**REST API solution investment**
+### **REST API solution investment**
 
 **1. Team and duration (in reais)**
 
@@ -41,7 +41,7 @@ Scenario | Salary cost | Infra & tools (R$) | Total Over System Lifetime (USD)
 -- | -- | -- | --
 Base (2 months) | 7.066X | 60.000 | 1,032,826.67
 
-**Software Consultant Impact (LIMS)**
+## **Software Consultant Impact (LIMS)**
 
 I am a specialist in LIMS (Laboratory Information Management Systems).
 
