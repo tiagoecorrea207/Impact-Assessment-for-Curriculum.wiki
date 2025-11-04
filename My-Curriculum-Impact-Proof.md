@@ -41,6 +41,9 @@ Scenario | Salary cost | Infra & tools (R$) | Total Over System Lifetime (USD)
 -- | -- | -- | --
 Base (2 months) | 7.066X | 60.000 | _**1,032,826.67**_
 
+Operational cost over 30 years: > USD 2 million
+Operational cost savings over 30 years: > 2 million - 1,032,826.67 or **> USD 1 M**
+
 ## **Software Consultant Impact (LIMS)**
 
 I am a specialist in LIMS (Laboratory Information Management Systems).
