@@ -39,7 +39,7 @@ Subtotal – Infra + tools |   |   | R$ 60,000
 
 Scenario | Salary cost | Infra & tools (R$) | Total Over System Lifetime (USD)
 -- | -- | -- | --
-Base (2 months) | 7.066X | 60.000 | _**1,032,826.67**_
+Base (2 months) | 7.066X | 60.000 | **1,032,826.67**
 
 Operational cost over 30 years: > USD 2 million
 Operational cost savings over 30 years: > 2 million - 1,032,826.67 or **> USD 1 M**
@@ -76,7 +76,7 @@ Average **monthly wages for laboratory technicians**, for each 10 years between 
 * Starting in 2025 - 4500
 * Starting in 2035 - 5500
 
-Average monthly wages for laboratory technicians, for 30 years = 4000 (13.3333 x 4000 = **53333 per year**)
+Average monthly wages for laboratory technicians, for 30 years = 4000 (13.3333 x 4000 = 53333 per year)
 
 Number of laboratory technicians across laboratories:
 
