@@ -1,6 +1,6 @@
 **Senior Software Engineer Impact**
 
-**Revenue of tax services (ISS) for São Paulo, SP, Brasil (2024):**
+***Revenue of tax services (ISS) for São Paulo, SP, Brasil (2024):**
 
 Read the official data [here](https://prefeitura.sp.gov.br/documents/d/fazenda/inciso-i-arrecadacao22024)
 
@@ -22,6 +22,20 @@ QA / Performance Engineer | X | 2 | 2X
 DevOps / SysAdmin + Security | 0.8X × 0.5 × 2 | 2 | 0.8X
 DBA | 1.333X × 0.1 × 2 | 2 | 0.266X
 Subtotal – Salaries |   |   | 7.066X
+
+**2. Infrastructure &amp; tooling (converted from USD → BRL)**
+Item | USD estimate | Exchange rate (BRL/USD) | R$ estimate
+-- | -- | -- | --
+3 × Windows Server VMs (2 months @ US$ 500 each) | 3 000 USD | × 4 | R$ 12,000
+Oracle licence (allocation / tuning window) | 5 000 USD | × 4 | R$ 20,000
+Dev tools + load-test + monitoring | 4 000 USD | × 4 | R$ 16,000
+Other tools | 3 000 USD | × 4 | R$ 12,000
+Subtotal – Infra + tools |   |   | R$ 60,000
+
+**3. Total project cost**
+Scenario | Salary cost | Infra & tools (R$) | Total Over System Lifetime (USD)
+-- | -- | -- | --
+Base (2 months) | 7.066X | 60.000 | 1,032,826.67
 
 **Software Consultant Impact (LIMS)**
 
