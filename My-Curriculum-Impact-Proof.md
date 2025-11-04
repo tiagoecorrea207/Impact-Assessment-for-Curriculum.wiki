@@ -43,7 +43,7 @@ Base (2 months) | 7.066X | 75,000 | **1,013,544**
 
 Operational cost over 30 years: at least the double of the initial deployment of the REST API solution
 
-Operational cost savings over 30 years: > 1,013,544 or **> USD 1 M**
+Operational cost savings over 30 years: > 1,013,544 or _**> USD 1 M**_
 
 ## **Software Consultant Impact (LIMS)**
 
@@ -99,7 +99,7 @@ whose values below were calculated accordingly:
 
 * Hours per site, per day, analysts spend manually transcribing data: Fixed that 15 minutes per hour are consumed, for this task, by each laboratory technician. Only data transcription that can be replaced by instrument integration was covered, using this rule: Lab 1 - 2 lab technicians per shift (had manual data transcription replaceable by instrument integration); Lab 2 - 2 technicians per shift; Labs 3, 4 and 5 - 1 technician per shift.
 
-Find [here](https://github.com/user-attachments/files/23292485/Calc.pdf) results for this simulation in terms of cost savings for the large Brazilian company. Average yearly direct cost savings, because of LIMS adoption, of USD 626,574, or **USD 18,8 million**, in 30 years.
+Find [here](https://github.com/user-attachments/files/23292485/Calc.pdf) results for this simulation in terms of cost savings for the large Brazilian company. Average yearly direct cost savings, because of LIMS adoption, of USD 626,574, or _**USD 18,8 million**_, in 30 years.
 
 
 
