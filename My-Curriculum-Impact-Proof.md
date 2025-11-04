@@ -12,7 +12,21 @@ Read data [here](https://www.statista.com/statistics/259227/largest-cities-in-br
 
 **11.9 million**
 
+<html>
+<body>
+<b style="font-weight:normal;" id="docs-internal-guid-509535a2-7fff-9833-035e-b242cca8c5f8"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:4pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">1. Team and duration (in reais)</span></p><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+Role | Monthly wage (R$) | Months | Cost
+-- | -- | -- | --
+Senior Backend Engineer 1 | X | 2 | 2X
+Senior Backend Engineer 2 | X | 2 | 2X
+QA / Performance Engineer | X | 2 | 2X
+DevOps / SysAdmin + Security | 0.8X × 0.5 × 2 | 2 | 0.8X
+DBA | 1.333X × 0.1 × 2 | 2 | 0.266X
+Subtotal – Salaries |   |   | 7.066X
 
+</div><br /></b>
+</body>
+</html>
 
 **Software Consultant Impact (LIMS)**
 
