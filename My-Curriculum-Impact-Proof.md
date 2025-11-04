@@ -14,7 +14,7 @@ Read data [here](https://www.statista.com/statistics/259227/largest-cities-in-br
 
 **1. Team and duration (in reais)**
 
-**Role | Monthly wage (R$) | Months | Cost**
+Role | Monthly wage (R$) | Months | Cost
 -- | -- | -- | --
 Senior Backend Engineer 1 | X | 2 | 2X
 Senior Backend Engineer 2 | X | 2 | 2X
