@@ -4,7 +4,7 @@
 
 Read the official data [here](https://prefeitura.sp.gov.br/documents/d/fazenda/inciso-i-arrecadacao22024)
 
-15.487.733.449 * (Brazil real to USD exchange rate, as of 2025, or 1/5.5) = _**2.8 billion**_
+15.487.733.449 * (Brazil real to USD exchange rate, as of 2025, or 1/5) = _**3.097 billion**_
 
 ### **Number of citizens living on São Paulo, SP, Brasil (2024):**
 
@@ -29,20 +29,20 @@ Subtotal – Salaries |   |   | 7.066X
 
 Item | USD estimate | Exchange rate (BRL/USD) | R$ estimate
 -- | -- | -- | --
-3 × Windows Server VMs (2 months @ US$ 500 each) | 3 000 USD | × 4 | R$ 12,000
-Oracle licence (allocation / tuning window) | 5 000 USD | × 4 | R$ 20,000
-Dev tools + load-test + monitoring | 4 000 USD | × 4 | R$ 16,000
-Other tools | 3 000 USD | × 4 | R$ 12,000
-Subtotal – Infra + tools |   |   | R$ 60,000
+3 × Windows Server VMs (2 months @ US$ 500 each) | 3 000 USD | × 5 | R$ 15,000
+Oracle licence (allocation / tuning window) | 5 000 USD | × 5 | R$ 25,000
+Dev tools + load-test + monitoring | 4 000 USD | × 5 | R$ 20,000
+Other tools | 3 000 USD | × 5 | R$ 15,000
+Subtotal – Infra + tools |   |   | R$ 75,000
 
 **3. Total project cost**
 
 Scenario | Salary cost | Infra & tools (R$) | Total Over System Lifetime (USD)
 -- | -- | -- | --
-Base (2 months) | 7.066X | 60.000 | **1,032,826.67**
+Base (2 months) | 7.066X | 75,000 | **1,013,544**
 
-Operational cost over 30 years: > USD 2 million
-Operational cost savings over 30 years: > 2 million - 1,032,826.67 or **> USD 1 M**
+Operational cost over 30 years: at least the double of the initial deployment of the REST API solution
+Operational cost savings over 30 years: > 1,013,544 or **> USD 1 M**
 
 ## **Software Consultant Impact (LIMS)**
 
@@ -67,7 +67,7 @@ The projected **Sample Output** from all business processes were:
 * BP5 - 75 samples per day
 * BP6 - 18 samples per day
 
-Total amount of samples in a year for all laboratories = **265,720**
+Total amount of samples in a year for all laboratories = 265,720
 
 Average **monthly wages for laboratory technicians**, for each 10 years between 2005 and 2035, in Brazil real:
 
@@ -98,7 +98,7 @@ whose values below were calculated accordingly:
 
 * Hours per site, per day, analysts spend manually transcribing data: Fixed that 15 minutes per hour are consumed, for this task, by each laboratory technician. Only data transcription that can be replaced by instrument integration was covered, using this rule: Lab 1 - 2 lab technicians per shift (had manual data transcription replaceable by instrument integration); Lab 2 - 2 technicians per shift; Labs 3, 4 and 5 - 1 technician per shift.
 
-Find [here](https://github.com/user-attachments/files/23292485/Calc.pdf) results for this simulation in terms of cost savings for the large Brazilian company. Average yearly direct cost savings, because of LIMS adoption, of _**USD 626,574**_, or USD 18,8 million, in 30 years.
+Find [here](https://github.com/user-attachments/files/23292485/Calc.pdf) results for this simulation in terms of cost savings for the large Brazilian company. Average yearly direct cost savings, because of LIMS adoption, of USD 626,574, or **USD 18,8 million**, in 30 years.
 
 
 
