@@ -12,6 +12,8 @@ Read data [here](https://www.statista.com/statistics/259227/largest-cities-in-br
 
 **11.9 million**
 
+**REST API solution investment**
+
 **1. Team and duration (in reais)**
 
 Role | Monthly wage (R$) | Months | Cost
@@ -24,6 +26,7 @@ DBA | 1.333X × 0.1 × 2 | 2 | 0.266X
 Subtotal – Salaries |   |   | 7.066X
 
 **2. Infrastructure &amp; tooling (converted from USD → BRL)**
+
 Item | USD estimate | Exchange rate (BRL/USD) | R$ estimate
 -- | -- | -- | --
 3 × Windows Server VMs (2 months @ US$ 500 each) | 3 000 USD | × 4 | R$ 12,000
@@ -33,6 +36,7 @@ Other tools | 3 000 USD | × 4 | R$ 12,000
 Subtotal – Infra + tools |   |   | R$ 60,000
 
 **3. Total project cost**
+
 Scenario | Salary cost | Infra & tools (R$) | Total Over System Lifetime (USD)
 -- | -- | -- | --
 Base (2 months) | 7.066X | 60.000 | 1,032,826.67
